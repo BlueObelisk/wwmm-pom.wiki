@@ -48,7 +48,7 @@ mvn verify gpg:sign  install:install deploy:deploy
 ```
 7) Log in to https://oss.sonatype.org with your OSSRA/JIRA details.
 
-8) Go to “Staging Repositories” on the left, and close the project. A series of checks will be performed.
+8) Go to “Staging Repositories” on the left, and close the project. A series of [checks](https://central.sonatype.org/pages/requirements.html) will be performed.
 
 9) If all goes OK, Release the project and it should [appear](https://search.maven.org/artifact/uk.ac.cam.ch.wwmm/wwmm-parent) a few hours later.
 
