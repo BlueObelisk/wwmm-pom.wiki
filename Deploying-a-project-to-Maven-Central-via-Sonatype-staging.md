@@ -50,7 +50,7 @@ mvn verify gpg:sign  install:install deploy:deploy
 
 8) Go to “Staging Repositories” on the left, and close the project. A series of checks will be performed.
 
-9) If all goes OK, Release the project.
+9) If all goes OK, Release the project and it should [appear](https://search.maven.org/artifact/uk.ac.cam.ch.wwmm/wwmm-parent) a few hours later.
 
 ### Refs
 http://maven.apache.org/guides/mini/guide-central-repository-upload.html
