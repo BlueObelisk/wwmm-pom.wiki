@@ -1,4 +1,4 @@
-The following is a guide on how to deploy Maven artifact to Maven Central. It assumes a Linux OS, and is based upon an example deployment of wwmm-pom, but is applicable for most of the BlueObelisk Maven projects.
+The following is a guide on how to deploy Maven artifact to Maven Central. It assumes a Linux OS, and is based upon an example deployment of wwmm-pom, but is applicable for most of the [BlueObelisk](https://github.com/BlueObelisk) Maven projects.
 
 1) Create a GPG key
 ```bash
