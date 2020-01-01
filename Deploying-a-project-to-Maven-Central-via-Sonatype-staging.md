@@ -57,5 +57,6 @@ http://maven.apache.org/guides/mini/guide-central-repository-upload.html
 
 https://docs.sonatype.org/display/Repository/Choosing+your+Coordinates
 
-http://central.sonatype.org/pages/ossrh-guide.html
+https://central.sonatype.org/pages/ossrh-guide.html
 
+https://central.sonatype.org/pages/releasing-the-deployment.html
